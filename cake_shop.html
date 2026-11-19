@@ -7,6 +7,9 @@
         legend{
             color: rgb(169, 59, 59);
         }
+        sup{
+            color: red;
+        }
     </style>
     <title>Box Cake</title>
 </head>
@@ -15,13 +18,13 @@
     <fieldset>
         <legend>Personal Information</legend>
         <label> Full Name:</label>
-        <input type="text" required placeholder="e.g. John Smith">
+        <input type="text" required placeholder="e.g. John Smith"><sup>*</sup>
         <br>
         <label>Password: &nbsp;</label>
-        <input type="password">
+        <input type="password"><sup>*</sup>
         <br>
         <label>Email: &nbsp; &nbsp; &nbsp; &nbsp;</label>
-        <input type="Email">
+        <input type="Email"><sup>*</sup>
         <br>
         <label>Gender:</label>
         <br>
@@ -42,10 +45,10 @@
         <legend>Box Cake Customization</legend>
         <label>Base:</label>
         <input type="radio" name="base">Egg
-        <input type="radio" name="base">Eggless
+        <input type="radio" name="base">Eggless<sup>*</sup>
         <br>
         <br>
-        <label>Ingredients:</label>
+        <label>Ingredients:</label><sup>*</sup>
         <br>
         <input type="checkbox">chocolate
         <br>
@@ -57,17 +60,17 @@
         <br>
         <input type="checkbox">strawberry
         <br>
-        <input type="checkbox">resp
+        <input type="checkbox">raspberries
         <br>
-        <input type="checkbox">chocolate
+        <input type="checkbox">ferrero rocher
         <br>
-        <input type="checkbox">chocolate
+        <input type="checkbox">oreos
         <br>
-        <input type="checkbox">chocolate
+        <input type="checkbox">grapes
         <br>
-        <input type="checkbox">chocolate
+        <input type="checkbox">nutella
         <br>
-        <input type="checkbox">chocolate
+        <input type="checkbox">dark chocolate
     </fieldset>
     <input type="submit">
 </body>
