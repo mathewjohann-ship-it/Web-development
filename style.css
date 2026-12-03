@@ -1,0 +1,22 @@
+body{
+    background-color: black;
+    color: white;
+}
+
+.titles{
+    border: 2px solid white;
+    display: flex;
+    justify-content: center;
+}
+
+.subh{
+    color: red;
+}
+
+#tbl{
+    display: flex;
+    justify-content: center;
+    border: none;
+    background-color: darkblue;
+    
+}
