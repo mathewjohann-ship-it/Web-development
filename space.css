@@ -1,32 +1,84 @@
-body{
+
+body {
     height: 100vh;
+    margin: 0;
     animation: days 7s infinite alternate;
     display: flex;
     justify-content: center;
 }
 
-@keyframes days{
-    from {background-image: linear-gradient(to bottom, black, darkblue);}
-    to {background-image: linear-gradient(to bottom, rgb(20, 185, 240), rgb(230, 220, 220));}
+@keyframes days {
+    from {
+        background-image: linear-gradient(to bottom, black, darkblue);
+    }
+    to {
+        background-image: linear-gradient(to bottom, rgb(20, 185, 240), rgb(230, 220, 220));
+    }
 }
-h1{
+
+h1 {
     height: 40px;
     padding: 10px;
 }
 
-#space{
+#space {
     animation: wordswitch 7s infinite alternate;
 }
 
-@keyframes wordswitch{
-    from {color: white;}
-    to {color: none;}
+@keyframes wordswitch {
+    from {
+        color: white;
+    }
+    to {
+        color: rgba(0, 0, 0, 0);
+    }
 }
-#day{
+
+#day {
     animation: dayswitch 7s infinite alternate;
 }
 
-@keyframes dayswitch{
-    from {color: black;}
-    to {color: none;}
+@keyframes dayswitch {
+    from {
+        color: rgba(0, 0, 0, 0);
+    }
+    to {
+        color: black;
+    }
+}
+
+/* Shooting star animation */
+
+#star {
+    position: fixed;
+    width: 150px;
+    height: 150px;
+    top: 10%;
+    left: 100%;
+    opacity: 0;
+    animation: shooting 4s infinite;
+}
+
+@keyframes shooting {
+    0% {
+        left: 100%;
+        top: 10%;
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    70% {
+        left: -150px;
+        top: 60%;
+        opacity: 1;
+    }
+
+    100% {
+        left: -150px;
+        top: 60%;
+        opacity: 0;
+    }
 }
