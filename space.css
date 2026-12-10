@@ -1,0 +1,32 @@
+body{
+    height: 100vh;
+    animation: days 7s infinite alternate;
+    display: flex;
+    justify-content: center;
+}
+
+@keyframes days{
+    from {background-image: linear-gradient(to bottom, black, darkblue);}
+    to {background-image: linear-gradient(to bottom, rgb(20, 185, 240), rgb(230, 220, 220));}
+}
+h1{
+    height: 40px;
+    padding: 10px;
+}
+
+#space{
+    animation: wordswitch 7s infinite alternate;
+}
+
+@keyframes wordswitch{
+    from {color: white;}
+    to {color: none;}
+}
+#day{
+    animation: dayswitch 7s infinite alternate;
+}
+
+@keyframes dayswitch{
+    from {color: black;}
+    to {color: none;}
+}
