@@ -1,0 +1,28 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: black;
+    height: 100vh;
+}
+
+#title{
+    border: 2px solid goldenrod;
+    transform: rotate(15deg);
+    width:fit-content;
+    padding: 20px;
+    color: gold;
+    text-shadow:
+    0 0 7px gold,
+    0 0 10px gold,
+    0 0 21px gold,
+    0 0 80px gold,
+    0 0 80px gold,
+    0 0 80px gold;
+}
+
+table{
+    color: gold;
+    border:goldenrod;
+    border: 3px;
+}
